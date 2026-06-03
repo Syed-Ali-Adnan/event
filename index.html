@@ -1,0 +1,11 @@
+<button id="btn">Click Me</button>
+<p id="count">0</p>
+
+<script>
+let counter = 0;
+
+document.getElementById("btn").addEventListener("click", function () {
+    counter++;
+    document.getElementById("count").innerText = counter;
+});
+</script>
